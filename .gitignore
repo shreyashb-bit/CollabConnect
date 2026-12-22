@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+.env
+.env
+.streamlit/secrets.toml
+*.bak
