@@ -3,3 +3,6 @@
 .env
 .streamlit/secrets.toml
 *.bak
+
+__pycache__/
+*.pyc
