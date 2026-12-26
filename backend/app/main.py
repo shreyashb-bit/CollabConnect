@@ -1,5 +1,6 @@
 
 from fastapi import FastAPI
+from backend.app.routes import ml_routes
 
 from app.database import engine, Base
 import app.models
@@ -26,6 +27,7 @@ app = FastAPI(
     version="1.0.0"
 )
 
+app.include_router(ml_routes.router)
 
 # 2. Create Database Tables
 
