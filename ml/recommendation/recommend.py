@@ -4,11 +4,14 @@ import pandas as pd
 
 from sklearn.metrics.pairwise import cosine_similarity
 
-from preprocessing import preprocess_dataset
-from feature_engineering import transform_influencer_features
+from .preprocessing import preprocess_dataset
+from .feature_engineering import transform_influencer_features
 
 
-DATASET_PATH = "ml/datasets/influencers.csv"
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATASET_PATH = PROJECT_ROOT / "datasets" / "influencers.csv"
 
 
 def recommend_influencers(campaign, top_n=5):

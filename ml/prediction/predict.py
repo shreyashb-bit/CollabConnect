@@ -3,7 +3,10 @@ import os
 import joblib
 import pandas as pd
 
-MODEL_PATH = "ml/saved_models/campaign_prediction_model.pkl"
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+MODEL_PATH = PROJECT_ROOT / "saved_models" / "campaign_prediction_model.pkl"
 
 def predict_campaign(campaign):
     if not os.path.exists(MODEL_PATH):
