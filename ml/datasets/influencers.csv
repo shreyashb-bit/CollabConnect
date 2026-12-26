@@ -1,0 +1,17 @@
+
+influencer_id,name,niche,location,platform,followers,engagement_rate,average_views,price
+1,Rahul,Food,Thane,Instagram,15000,4.5,8000,3000
+2,Priya,Fashion,Mumbai,Instagram,25000,3.8,12000,5000
+3,Aman,Travel,Pune,YouTube,40000,5.2,20000,7000
+4,Sneha,Food,Mumbai,Instagram,10000,6.1,6000,2500
+5,Arjun,Technology,Thane,YouTube,30000,4.2,15000,6000
+6,Neha,Food,Thane,Instagram,22000,5.0,11000,4000
+7,Karan,Fitness,Pune,Instagram,18000,4.8,9000,3500
+8,Ananya,Fashion,Thane,Instagram,35000,3.9,16000,6500
+9,Vikas,Travel,Mumbai,YouTube,50000,4.7,25000,9000
+10,Isha,Food,Pune,Instagram,12000,5.5,7000,2800
+11,Rohan,Technology,Mumbai,Instagram,28000,4.0,13000,5500
+12,Meera,Food,Thane,YouTube,45000,5.8,22000,8000
+13,Dev,Fitness,Mumbai,Instagram,12000,3.5,5000,2500
+14,Kavya,Beauty,Pune,Instagram,20000,6.0,10000,4500
+15,Aditya,Food,Mumbai,YouTube,60000,4.9,30000,10000
